@@ -1,9 +1,9 @@
-:root { color-scheme: dark; --bg: #07110d; --surface: #0d1d16; --surface-2: #10271b; --text: #e4ffe9; --muted: #91b49c; --accent: #55ff8a; --line: #214d35; --danger: #ff7b7b; font-family: "Segoe UI", system-ui, sans-serif; }
+:root { color-scheme: light; --bg: #fffaf2; --surface: #ffffff; --surface-2: #fff0d6; --text: #2a211b; --muted: #73675e; --accent: #c65f2e; --line: #ead8c4; --danger: #bd443f; font-family: "Segoe UI", system-ui, sans-serif; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: radial-gradient(circle at 80% 0%, #10331f 0, var(--bg) 36rem); color: var(--text); line-height: 1.6; }
+body { margin: 0; background: radial-gradient(circle at 80% 0%, #fff0d6 0, var(--bg) 36rem); color: var(--text); line-height: 1.6; }
 a { color: inherit; }
-.site-header { align-items: center; background: rgba(7, 17, 13, .94); border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; padding: 1rem 5vw; position: sticky; top: 0; z-index: 2; }
+.site-header { align-items: center; background: rgba(255, 250, 242, .94); border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; padding: 1rem 5vw; position: sticky; top: 0; z-index: 2; }
 .brand { color: var(--accent); font-weight: 700; text-decoration: none; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 1.1rem; }
 .site-nav a, .text-link { color: var(--muted); text-decoration: none; }
@@ -30,7 +30,7 @@ h2 { font-size: clamp(2rem, 5vw, 3.5rem); }
 .game-shell { background: var(--surface); border: 1px solid var(--line); max-width: 620px; padding: 1rem; }
 .game-toolbar { color: var(--muted); display: flex; gap: 1rem; justify-content: space-between; margin-bottom: 1rem; }
 .game-toolbar strong { color: var(--accent); }
-.game-board { background: #041009; border: 1px solid var(--line); display: grid; gap: 1px; grid-template-columns: repeat(20, 1fr); aspect-ratio: 1; max-width: 560px; padding: 2px; }
+.game-board { background: #fffdf8; border: 1px solid var(--line); display: grid; gap: 1px; grid-template-columns: repeat(20, 1fr); aspect-ratio: 1; max-width: 560px; padding: 2px; }
 .game-cell { background: rgba(33, 77, 53, .18); border-radius: 2px; }
 .game-cell.snake { background: var(--accent); box-shadow: 0 0 8px rgba(85, 255, 138, .5); }
 .game-cell.food { background: #ffcf5a; border-radius: 50%; box-shadow: 0 0 8px rgba(255, 207, 90, .55); }
